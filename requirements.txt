@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.2.2
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+xgboost
+prophet
+tensorflow
+holidays
+fastapi
+uvicorn
+joblib

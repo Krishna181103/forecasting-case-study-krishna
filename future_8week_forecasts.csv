@@ -1,0 +1,345 @@
+State,Category,Forecast_Week,Selected_Model,Forecast_Total
+Alabama,Beverages,2023-12-10,XGBoost,395068288.0
+Alabama,Beverages,2023-12-17,XGBoost,379685280.0
+Alabama,Beverages,2023-12-24,XGBoost,375219456.0
+Alabama,Beverages,2023-12-31,XGBoost,375741472.0
+Alabama,Beverages,2024-01-07,XGBoost,320520704.0
+Alabama,Beverages,2024-01-14,XGBoost,309433536.0
+Alabama,Beverages,2024-01-21,XGBoost,314059584.0
+Alabama,Beverages,2024-01-28,XGBoost,301244768.0
+Arizona,Beverages,2023-12-10,XGBoost,394721280.0
+Arizona,Beverages,2023-12-17,XGBoost,402560928.0
+Arizona,Beverages,2023-12-24,XGBoost,403321760.0
+Arizona,Beverages,2023-12-31,XGBoost,403321760.0
+Arizona,Beverages,2024-01-07,XGBoost,335435520.0
+Arizona,Beverages,2024-01-14,XGBoost,311055808.0
+Arizona,Beverages,2024-01-21,XGBoost,305793760.0
+Arizona,Beverages,2024-01-28,XGBoost,308012256.0
+Arkansas,Beverages,2023-12-10,XGBoost,208211504.0
+Arkansas,Beverages,2023-12-17,XGBoost,196442128.0
+Arkansas,Beverages,2023-12-24,XGBoost,198830240.0
+Arkansas,Beverages,2023-12-31,XGBoost,198830240.0
+Arkansas,Beverages,2024-01-07,XGBoost,165910272.0
+Arkansas,Beverages,2024-01-14,XGBoost,157715952.0
+Arkansas,Beverages,2024-01-21,XGBoost,155175072.0
+Arkansas,Beverages,2024-01-28,XGBoost,150613280.0
+California,Beverages,2023-12-10,XGBoost,1610221952.0
+California,Beverages,2023-12-17,XGBoost,1724022272.0
+California,Beverages,2023-12-24,XGBoost,1576484096.0
+California,Beverages,2023-12-31,XGBoost,1692472576.0
+California,Beverages,2024-01-07,XGBoost,1458377088.0
+California,Beverages,2024-01-14,XGBoost,1404860544.0
+California,Beverages,2024-01-21,XGBoost,1319844224.0
+California,Beverages,2024-01-28,XGBoost,1282975232.0
+Colorado,Beverages,2023-12-10,XGBoost,315914144.0
+Colorado,Beverages,2023-12-17,XGBoost,339650944.0
+Colorado,Beverages,2023-12-24,XGBoost,339173184.0
+Colorado,Beverages,2023-12-31,XGBoost,339173184.0
+Colorado,Beverages,2024-01-07,XGBoost,296213696.0
+Colorado,Beverages,2024-01-14,XGBoost,292768384.0
+Colorado,Beverages,2024-01-21,XGBoost,259910160.0
+Colorado,Beverages,2024-01-28,XGBoost,251927472.0
+Connecticut,Beverages,2023-12-10,XGBoost,162114304.0
+Connecticut,Beverages,2023-12-17,XGBoost,162680752.0
+Connecticut,Beverages,2023-12-24,XGBoost,161877600.0
+Connecticut,Beverages,2023-12-31,XGBoost,163728336.0
+Connecticut,Beverages,2024-01-07,XGBoost,140820000.0
+Connecticut,Beverages,2024-01-14,XGBoost,122795864.0
+Connecticut,Beverages,2024-01-21,XGBoost,116337528.0
+Connecticut,Beverages,2024-01-28,XGBoost,108444408.0
+Florida,Beverages,2023-12-10,XGBoost,1677408512.0
+Florida,Beverages,2023-12-17,XGBoost,1312075392.0
+Florida,Beverages,2023-12-24,XGBoost,1308565888.0
+Florida,Beverages,2023-12-31,XGBoost,1330454784.0
+Florida,Beverages,2024-01-07,XGBoost,1158206720.0
+Florida,Beverages,2024-01-14,XGBoost,1107567744.0
+Florida,Beverages,2024-01-21,XGBoost,1115312896.0
+Florida,Beverages,2024-01-28,XGBoost,1097282560.0
+Georgia,Beverages,2023-12-10,XGBoost,685013184.0
+Georgia,Beverages,2023-12-17,XGBoost,699969728.0
+Georgia,Beverages,2023-12-24,XGBoost,697326464.0
+Georgia,Beverages,2023-12-31,XGBoost,697326464.0
+Georgia,Beverages,2024-01-07,XGBoost,651336448.0
+Georgia,Beverages,2024-01-14,XGBoost,633723328.0
+Georgia,Beverages,2024-01-21,XGBoost,639820928.0
+Georgia,Beverages,2024-01-28,XGBoost,614381824.0
+Illinois,Beverages,2023-12-10,XGBoost,565078528.0
+Illinois,Beverages,2023-12-17,XGBoost,572696576.0
+Illinois,Beverages,2023-12-24,XGBoost,575970752.0
+Illinois,Beverages,2023-12-31,XGBoost,575056832.0
+Illinois,Beverages,2024-01-07,XGBoost,517503168.0
+Illinois,Beverages,2024-01-14,XGBoost,455286432.0
+Illinois,Beverages,2024-01-21,XGBoost,420685664.0
+Illinois,Beverages,2024-01-28,XGBoost,391743712.0
+Indiana,Beverages,2023-12-10,XGBoost,384000960.0
+Indiana,Beverages,2023-12-17,XGBoost,384178752.0
+Indiana,Beverages,2023-12-24,XGBoost,373748256.0
+Indiana,Beverages,2023-12-31,XGBoost,370074944.0
+Indiana,Beverages,2024-01-07,XGBoost,302072448.0
+Indiana,Beverages,2024-01-14,XGBoost,292828544.0
+Indiana,Beverages,2024-01-21,XGBoost,265208080.0
+Indiana,Beverages,2024-01-28,XGBoost,260244000.0
+Iowa,Beverages,2023-12-10,XGBoost,171454400.0
+Iowa,Beverages,2023-12-17,XGBoost,190264096.0
+Iowa,Beverages,2023-12-24,XGBoost,190264096.0
+Iowa,Beverages,2023-12-31,XGBoost,189964176.0
+Iowa,Beverages,2024-01-07,XGBoost,170293568.0
+Iowa,Beverages,2024-01-14,XGBoost,161689808.0
+Iowa,Beverages,2024-01-21,XGBoost,156242176.0
+Iowa,Beverages,2024-01-28,XGBoost,155117392.0
+Kansas,Beverages,2023-12-10,XGBoost,160498736.0
+Kansas,Beverages,2023-12-17,XGBoost,163469824.0
+Kansas,Beverages,2023-12-24,XGBoost,163114464.0
+Kansas,Beverages,2023-12-31,XGBoost,164793664.0
+Kansas,Beverages,2024-01-07,XGBoost,138137456.0
+Kansas,Beverages,2024-01-14,XGBoost,127931400.0
+Kansas,Beverages,2024-01-21,XGBoost,127315760.0
+Kansas,Beverages,2024-01-28,XGBoost,122710552.0
+Kentucky,Beverages,2023-12-10,XGBoost,328482016.0
+Kentucky,Beverages,2023-12-17,XGBoost,306347776.0
+Kentucky,Beverages,2023-12-24,XGBoost,308332704.0
+Kentucky,Beverages,2023-12-31,XGBoost,310875616.0
+Kentucky,Beverages,2024-01-07,XGBoost,262042080.0
+Kentucky,Beverages,2024-01-14,XGBoost,250988816.0
+Kentucky,Beverages,2024-01-21,XGBoost,248571584.0
+Kentucky,Beverages,2024-01-28,XGBoost,243868720.0
+Louisiana,Beverages,2023-12-10,XGBoost,348121856.0
+Louisiana,Beverages,2023-12-17,XGBoost,366671040.0
+Louisiana,Beverages,2023-12-24,XGBoost,334941280.0
+Louisiana,Beverages,2023-12-31,XGBoost,359126432.0
+Louisiana,Beverages,2024-01-07,XGBoost,306522240.0
+Louisiana,Beverages,2024-01-14,XGBoost,307225152.0
+Louisiana,Beverages,2024-01-21,XGBoost,319250496.0
+Louisiana,Beverages,2024-01-28,XGBoost,289676288.0
+Maine,Beverages,2023-12-10,XGBoost,85643816.0
+Maine,Beverages,2023-12-17,XGBoost,87313784.0
+Maine,Beverages,2023-12-24,XGBoost,86900400.0
+Maine,Beverages,2023-12-31,XGBoost,87324568.0
+Maine,Beverages,2024-01-07,XGBoost,79304952.0
+Maine,Beverages,2024-01-14,XGBoost,73512616.0
+Maine,Beverages,2024-01-21,XGBoost,65024928.0
+Maine,Beverages,2024-01-28,XGBoost,62418704.0
+Maryland,Beverages,2023-12-10,XGBoost,274057952.0
+Maryland,Beverages,2023-12-17,XGBoost,298326240.0
+Maryland,Beverages,2023-12-24,XGBoost,296852256.0
+Maryland,Beverages,2023-12-31,XGBoost,301864320.0
+Maryland,Beverages,2024-01-07,XGBoost,255074416.0
+Maryland,Beverages,2024-01-14,XGBoost,225549232.0
+Maryland,Beverages,2024-01-21,XGBoost,211559632.0
+Maryland,Beverages,2024-01-28,XGBoost,209661216.0
+Massachusetts,Beverages,2023-12-10,XGBoost,324304512.0
+Massachusetts,Beverages,2023-12-17,XGBoost,342250688.0
+Massachusetts,Beverages,2023-12-24,XGBoost,362854720.0
+Massachusetts,Beverages,2023-12-31,XGBoost,326673216.0
+Massachusetts,Beverages,2024-01-07,XGBoost,281974848.0
+Massachusetts,Beverages,2024-01-14,XGBoost,244547376.0
+Massachusetts,Beverages,2024-01-21,XGBoost,222203072.0
+Massachusetts,Beverages,2024-01-28,XGBoost,214821552.0
+Michigan,Beverages,2023-12-10,XGBoost,514910912.0
+Michigan,Beverages,2023-12-17,XGBoost,507653696.0
+Michigan,Beverages,2023-12-24,XGBoost,500523456.0
+Michigan,Beverages,2023-12-31,XGBoost,500523456.0
+Michigan,Beverages,2024-01-07,XGBoost,426602080.0
+Michigan,Beverages,2024-01-14,XGBoost,386908192.0
+Michigan,Beverages,2024-01-21,XGBoost,369724832.0
+Michigan,Beverages,2024-01-28,XGBoost,350558752.0
+Minnesota,Beverages,2023-12-10,XGBoost,256023472.0
+Minnesota,Beverages,2023-12-17,XGBoost,239503728.0
+Minnesota,Beverages,2023-12-24,XGBoost,234489600.0
+Minnesota,Beverages,2023-12-31,XGBoost,236972768.0
+Minnesota,Beverages,2024-01-07,XGBoost,221476592.0
+Minnesota,Beverages,2024-01-14,XGBoost,210225088.0
+Minnesota,Beverages,2024-01-21,XGBoost,214088496.0
+Minnesota,Beverages,2024-01-28,XGBoost,207941136.0
+Mississippi,Beverages,2023-12-10,XGBoost,226248400.0
+Mississippi,Beverages,2023-12-17,XGBoost,227653808.0
+Mississippi,Beverages,2023-12-24,XGBoost,226261840.0
+Mississippi,Beverages,2023-12-31,XGBoost,226261840.0
+Mississippi,Beverages,2024-01-07,XGBoost,203613104.0
+Mississippi,Beverages,2024-01-14,XGBoost,183603536.0
+Mississippi,Beverages,2024-01-21,XGBoost,169708144.0
+Mississippi,Beverages,2024-01-28,XGBoost,153694496.0
+Missouri,Beverages,2023-12-10,XGBoost,362236704.0
+Missouri,Beverages,2023-12-17,XGBoost,348010432.0
+Missouri,Beverages,2023-12-24,XGBoost,349376736.0
+Missouri,Beverages,2023-12-31,XGBoost,348567360.0
+Missouri,Beverages,2024-01-07,XGBoost,274520832.0
+Missouri,Beverages,2024-01-14,XGBoost,260792144.0
+Missouri,Beverages,2024-01-21,XGBoost,244712608.0
+Missouri,Beverages,2024-01-28,XGBoost,239582096.0
+Nebraska,Beverages,2023-12-10,XGBoost,104853768.0
+Nebraska,Beverages,2023-12-17,XGBoost,109994752.0
+Nebraska,Beverages,2023-12-24,XGBoost,110343536.0
+Nebraska,Beverages,2023-12-31,XGBoost,110343536.0
+Nebraska,Beverages,2024-01-07,XGBoost,92496704.0
+Nebraska,Beverages,2024-01-14,XGBoost,89418904.0
+Nebraska,Beverages,2024-01-21,XGBoost,88543776.0
+Nebraska,Beverages,2024-01-28,XGBoost,87384184.0
+Nevada,Beverages,2023-12-10,XGBoost,193959456.0
+Nevada,Beverages,2023-12-17,XGBoost,185301520.0
+Nevada,Beverages,2023-12-24,XGBoost,186461888.0
+Nevada,Beverages,2023-12-31,XGBoost,188340160.0
+Nevada,Beverages,2024-01-07,XGBoost,158635904.0
+Nevada,Beverages,2024-01-14,XGBoost,152022384.0
+Nevada,Beverages,2024-01-21,XGBoost,150238624.0
+Nevada,Beverages,2024-01-28,XGBoost,145030784.0
+New Hampshire,Beverages,2023-12-10,XGBoost,97323240.0
+New Hampshire,Beverages,2023-12-17,XGBoost,98575064.0
+New Hampshire,Beverages,2023-12-24,XGBoost,98643720.0
+New Hampshire,Beverages,2023-12-31,XGBoost,98643720.0
+New Hampshire,Beverages,2024-01-07,XGBoost,87694480.0
+New Hampshire,Beverages,2024-01-14,XGBoost,77349360.0
+New Hampshire,Beverages,2024-01-21,XGBoost,75285832.0
+New Hampshire,Beverages,2024-01-28,XGBoost,72338800.0
+New Mexico,Beverages,2023-12-10,XGBoost,126219848.0
+New Mexico,Beverages,2023-12-17,XGBoost,131252288.0
+New Mexico,Beverages,2023-12-24,XGBoost,133155592.0
+New Mexico,Beverages,2023-12-31,XGBoost,133014744.0
+New Mexico,Beverages,2024-01-07,XGBoost,104662344.0
+New Mexico,Beverages,2024-01-14,XGBoost,100184800.0
+New Mexico,Beverages,2024-01-21,XGBoost,95137024.0
+New Mexico,Beverages,2024-01-28,XGBoost,93416288.0
+New York,Beverages,2023-12-10,XGBoost,800654464.0
+New York,Beverages,2023-12-17,XGBoost,827726144.0
+New York,Beverages,2023-12-24,XGBoost,835518720.0
+New York,Beverages,2023-12-31,XGBoost,839181568.0
+New York,Beverages,2024-01-07,XGBoost,711393088.0
+New York,Beverages,2024-01-14,XGBoost,673851008.0
+New York,Beverages,2024-01-21,XGBoost,602206144.0
+New York,Beverages,2024-01-28,XGBoost,568956032.0
+North Carolina,Beverages,2023-12-10,XGBoost,614332928.0
+North Carolina,Beverages,2023-12-17,XGBoost,629201280.0
+North Carolina,Beverages,2023-12-24,XGBoost,629201280.0
+North Carolina,Beverages,2023-12-31,XGBoost,629201280.0
+North Carolina,Beverages,2024-01-07,XGBoost,542956416.0
+North Carolina,Beverages,2024-01-14,XGBoost,515404032.0
+North Carolina,Beverages,2024-01-21,XGBoost,500475200.0
+North Carolina,Beverages,2024-01-28,XGBoost,493015776.0
+Ohio,Beverages,2023-12-10,XGBoost,669697088.0
+Ohio,Beverages,2023-12-17,XGBoost,669033216.0
+Ohio,Beverages,2023-12-24,XGBoost,669033216.0
+Ohio,Beverages,2023-12-31,XGBoost,675964672.0
+Ohio,Beverages,2024-01-07,XGBoost,581183104.0
+Ohio,Beverages,2024-01-14,XGBoost,514892000.0
+Ohio,Beverages,2024-01-21,XGBoost,509674112.0
+Ohio,Beverages,2024-01-28,XGBoost,489972896.0
+Oklahoma,Beverages,2023-12-10,XGBoost,298277408.0
+Oklahoma,Beverages,2023-12-17,XGBoost,271362688.0
+Oklahoma,Beverages,2023-12-24,XGBoost,267244016.0
+Oklahoma,Beverages,2023-12-31,XGBoost,266953168.0
+Oklahoma,Beverages,2024-01-07,XGBoost,210130976.0
+Oklahoma,Beverages,2024-01-14,XGBoost,197940928.0
+Oklahoma,Beverages,2024-01-21,XGBoost,192115360.0
+Oklahoma,Beverages,2024-01-28,XGBoost,193317792.0
+Oregon,Beverages,2023-12-10,XGBoost,194810496.0
+Oregon,Beverages,2023-12-17,XGBoost,203950560.0
+Oregon,Beverages,2023-12-24,XGBoost,203344912.0
+Oregon,Beverages,2023-12-31,XGBoost,203344912.0
+Oregon,Beverages,2024-01-07,XGBoost,178369024.0
+Oregon,Beverages,2024-01-14,XGBoost,168958096.0
+Oregon,Beverages,2024-01-21,XGBoost,165111408.0
+Oregon,Beverages,2024-01-28,XGBoost,163439360.0
+Pennsylvania,Beverages,2023-12-10,XGBoost,653916800.0
+Pennsylvania,Beverages,2023-12-17,XGBoost,646961984.0
+Pennsylvania,Beverages,2023-12-24,XGBoost,646418880.0
+Pennsylvania,Beverages,2023-12-31,XGBoost,643640896.0
+Pennsylvania,Beverages,2024-01-07,XGBoost,558548224.0
+Pennsylvania,Beverages,2024-01-14,XGBoost,520538208.0
+Pennsylvania,Beverages,2024-01-21,XGBoost,488574336.0
+Pennsylvania,Beverages,2024-01-28,XGBoost,470874784.0
+Rhode Island,Beverages,2023-12-10,XGBoost,53341348.0
+Rhode Island,Beverages,2023-12-17,XGBoost,46569144.0
+Rhode Island,Beverages,2023-12-24,XGBoost,44461708.0
+Rhode Island,Beverages,2023-12-31,XGBoost,44506772.0
+Rhode Island,Beverages,2024-01-07,XGBoost,38384032.0
+Rhode Island,Beverages,2024-01-14,XGBoost,33840608.0
+Rhode Island,Beverages,2024-01-21,XGBoost,32688390.0
+Rhode Island,Beverages,2024-01-28,XGBoost,31406564.0
+South Carolina,Beverages,2023-12-10,XGBoost,394144768.0
+South Carolina,Beverages,2023-12-17,XGBoost,341021728.0
+South Carolina,Beverages,2023-12-24,XGBoost,368606528.0
+South Carolina,Beverages,2023-12-31,XGBoost,370539872.0
+South Carolina,Beverages,2024-01-07,XGBoost,334282944.0
+South Carolina,Beverages,2024-01-14,XGBoost,334703200.0
+South Carolina,Beverages,2024-01-21,XGBoost,334703200.0
+South Carolina,Beverages,2024-01-28,XGBoost,311995232.0
+South Dakota,Beverages,2023-12-10,XGBoost,51573844.0
+South Dakota,Beverages,2023-12-17,XGBoost,49769468.0
+South Dakota,Beverages,2023-12-24,XGBoost,49268264.0
+South Dakota,Beverages,2023-12-31,XGBoost,49180600.0
+South Dakota,Beverages,2024-01-07,XGBoost,44071960.0
+South Dakota,Beverages,2024-01-14,XGBoost,41135852.0
+South Dakota,Beverages,2024-01-21,XGBoost,39144804.0
+South Dakota,Beverages,2024-01-28,XGBoost,38018488.0
+Tennessee,Beverages,2023-12-10,XGBoost,531513696.0
+Tennessee,Beverages,2023-12-17,XGBoost,462882752.0
+Tennessee,Beverages,2023-12-24,XGBoost,468731712.0
+Tennessee,Beverages,2023-12-31,XGBoost,472531776.0
+Tennessee,Beverages,2024-01-07,XGBoost,393892320.0
+Tennessee,Beverages,2024-01-14,XGBoost,374183264.0
+Tennessee,Beverages,2024-01-21,XGBoost,374029632.0
+Tennessee,Beverages,2024-01-28,XGBoost,373693952.0
+Texas,Beverages,2023-12-10,XGBoost,1655021952.0
+Texas,Beverages,2023-12-17,XGBoost,1590267776.0
+Texas,Beverages,2023-12-24,XGBoost,1590267776.0
+Texas,Beverages,2023-12-31,XGBoost,1601846272.0
+Texas,Beverages,2024-01-07,XGBoost,1377735424.0
+Texas,Beverages,2024-01-14,XGBoost,1309731712.0
+Texas,Beverages,2024-01-21,XGBoost,1319545984.0
+Texas,Beverages,2024-01-28,XGBoost,1250474240.0
+Utah,Beverages,2023-12-10,XGBoost,150920752.0
+Utah,Beverages,2023-12-17,XGBoost,151581872.0
+Utah,Beverages,2023-12-24,XGBoost,150859264.0
+Utah,Beverages,2023-12-31,XGBoost,151179232.0
+Utah,Beverages,2024-01-07,XGBoost,136674496.0
+Utah,Beverages,2024-01-14,XGBoost,120345192.0
+Utah,Beverages,2024-01-21,XGBoost,115290984.0
+Utah,Beverages,2024-01-28,XGBoost,113001544.0
+Vermont,Beverages,2023-12-10,XGBoost,32509450.0
+Vermont,Beverages,2023-12-17,XGBoost,32708058.0
+Vermont,Beverages,2023-12-24,XGBoost,32708058.0
+Vermont,Beverages,2023-12-31,XGBoost,32708058.0
+Vermont,Beverages,2024-01-07,XGBoost,26910596.0
+Vermont,Beverages,2024-01-14,XGBoost,24798220.0
+Vermont,Beverages,2024-01-21,XGBoost,22138976.0
+Vermont,Beverages,2024-01-28,XGBoost,22143868.0
+Virginia,Beverages,2023-12-10,XGBoost,503735520.0
+Virginia,Beverages,2023-12-17,XGBoost,538271424.0
+Virginia,Beverages,2023-12-24,XGBoost,540756928.0
+Virginia,Beverages,2023-12-31,XGBoost,540756928.0
+Virginia,Beverages,2024-01-07,XGBoost,444853152.0
+Virginia,Beverages,2024-01-14,XGBoost,409398048.0
+Virginia,Beverages,2024-01-21,XGBoost,400309152.0
+Virginia,Beverages,2024-01-28,XGBoost,395451424.0
+Washington,Beverages,2023-12-10,XGBoost,329566496.0
+Washington,Beverages,2023-12-17,XGBoost,336561952.0
+Washington,Beverages,2023-12-24,XGBoost,336561952.0
+Washington,Beverages,2023-12-31,XGBoost,336561952.0
+Washington,Beverages,2024-01-07,XGBoost,284846176.0
+Washington,Beverages,2024-01-14,XGBoost,268458240.0
+Washington,Beverages,2024-01-21,XGBoost,268841728.0
+Washington,Beverages,2024-01-28,XGBoost,261916160.0
+West Virginia,Beverages,2023-12-10,XGBoost,122384168.0
+West Virginia,Beverages,2023-12-17,XGBoost,126731672.0
+West Virginia,Beverages,2023-12-24,XGBoost,126874960.0
+West Virginia,Beverages,2023-12-31,XGBoost,126658496.0
+West Virginia,Beverages,2024-01-07,XGBoost,107634208.0
+West Virginia,Beverages,2024-01-14,XGBoost,102832352.0
+West Virginia,Beverages,2024-01-21,XGBoost,103559520.0
+West Virginia,Beverages,2024-01-28,XGBoost,104709760.0
+Wisconsin,Beverages,2023-12-10,XGBoost,276176768.0
+Wisconsin,Beverages,2023-12-17,XGBoost,272869216.0
+Wisconsin,Beverages,2023-12-24,XGBoost,272180064.0
+Wisconsin,Beverages,2023-12-31,XGBoost,268298448.0
+Wisconsin,Beverages,2024-01-07,XGBoost,248288496.0
+Wisconsin,Beverages,2024-01-14,XGBoost,212618160.0
+Wisconsin,Beverages,2024-01-21,XGBoost,195333216.0
+Wisconsin,Beverages,2024-01-28,XGBoost,180352464.0
+Wyoming,Beverages,2023-12-10,XGBoost,44365828.0
+Wyoming,Beverages,2023-12-17,XGBoost,42332748.0
+Wyoming,Beverages,2023-12-24,XGBoost,43230556.0
+Wyoming,Beverages,2023-12-31,XGBoost,41004336.0
+Wyoming,Beverages,2024-01-07,XGBoost,36227700.0
+Wyoming,Beverages,2024-01-14,XGBoost,34424932.0
+Wyoming,Beverages,2024-01-21,XGBoost,31622380.0
+Wyoming,Beverages,2024-01-28,XGBoost,29859670.0
