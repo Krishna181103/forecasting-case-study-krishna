@@ -74,4 +74,3 @@ git commit -m "Add forecasting case study project"
 git push -u origin main
 ```
 
-Do not upload `__pycache__`, `.pyc`, `.env`, or virtual environment folders.
